@@ -31,7 +31,7 @@ A SQL backup is included at the root of the project: `database.sql`
 ### 1. Clone the repository
 
 ```bash
-git clone (https://sokmey230@github.com/sokmey230/Shoe-Ecommerce.git)
+git clone https://sokmey230@github.com/sokmey230/Shoe-Ecommerce.git
 cd sneakpeak-laravel
 ```
 
